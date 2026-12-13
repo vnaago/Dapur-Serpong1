@@ -12,17 +12,23 @@ Aplikasi ini dikembangkan menggunakan React, TypeScript, dan Vite.
 - Browser modern seperti Google Chrome, Mozilla Firefox, atau Microsoft Edge.
 
 ### Langkah-langkah
-
-1. Ekstrak file ZIP.
-2. Buka folder project melalui terminal atau VS Code.
-3. Jalankan perintah berikut di terminal:
-4. Jalankan aplikasi dalam mode development:
+1. Download repository melalui GitHub dengan memilih Code → Download ZIP.
+2. Ekstrak file ZIP.
+3. Buka folder project melalui terminal atau VS Code.
+4. Jalankan perintah berikut di terminal:
+   
+   ```bash
+   npm install
+   ```
+untuk install dependencies.
+   
+5. Jalankan aplikasi dalam mode development:
 
    ```bash
    npm run dev
    ```
 
-5. Buka alamat lokal yang ditampilkan di terminal, biasanya:
+6. Buka alamat lokal yang ditampilkan di terminal, biasanya:
 
    ```text
    http://localhost:5173
