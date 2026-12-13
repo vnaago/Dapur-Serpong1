@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 8">
+<circle id="Ellipse 6" cx="30" cy="30" r="29" fill="#D97706" stroke-width="2" stroke="white"/>
+<g id="Group 5">
+<rect id="Rectangle 13" x="17.815" y="23.2189" width="25.3279" height="19.6995" fill="white"/>
+<mask id="stroke0_0_56" fill="white">
+<path d="M29.1459 16.9059C29.905 16.2273 31.0528 16.2273 31.8118 16.9059L39.1658 23.4801C40.5348 24.7039 39.6692 26.9711 37.8329 26.9711H23.1249C21.2886 26.9711 20.423 24.7039 21.7919 23.4801L29.1459 16.9059Z"/>
+</mask>
+<path id="Polygon 2" d="M23.1249 26.9711H37.8329C39.6692 26.9711 40.5348 24.7039 39.1658 23.4801L31.8118 16.9059C31.0528 16.2273 29.905 16.2273 29.1459 16.9059L21.7919 23.4801C20.423 24.7039 21.2886 26.9711 23.1249 26.9711Z" stroke-width="6" stroke="white" mask="url(#stroke0_0_56)"/>
+<g id="DapurSerpong">
+<rect id="Rectangle 2" x="26.8398" y="30.9499" width="7.35092" height="0.800596" rx="0.400298" fill="#FF8D28"/>
+<rect id="Rectangle 5" x="27.7132" y="30.5132" width="5.60417" height="0.800596" rx="0.400298" fill="#FF8D28"/>
+<rect id="Rectangle 3" x="26.2575" y="32.3327" width="8.44265" height="4.73079" rx="2.3654" fill="#FF8D28"/>
+<rect id="Rectangle 4" x="29.5327" y="30.0037" width="1.89232" height="1.01894" rx="0.50947" fill="#FF8D28"/>
+<circle id="Ellipse 1" cx="30.4424" cy="29.9673" r="0.181954" fill="#FF8D28"/>
+</g>
+</g>
+</g>
+</svg>
+
